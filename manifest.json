@@ -1,0 +1,13 @@
+{
+  "name": "PokéProfit — Trading Desk",
+  "short_name": "PokéProfit",
+  "description": "Dashboard personnel pour suivre achats, ventes, stock et performances Pokémon TCG.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090c12",
+  "theme_color": "#090c12",
+  "icons": [
+    { "src": "./pokeprofit-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
